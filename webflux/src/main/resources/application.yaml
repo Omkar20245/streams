@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: webflux.test
+
+server:
+  port: 8082
